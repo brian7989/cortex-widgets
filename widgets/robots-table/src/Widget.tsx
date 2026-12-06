@@ -3,7 +3,7 @@ import { type RobotStatus, useCortexAction, useCortexData } from "@brian7989/cor
 
 const STATUS_META: Record<RobotStatus, { label: string; color: string }> = {
   idle: { label: "Idle", color: "gray" },
-  moving: { label: "Moving", color: "indigo" },
+  moving: { label: "Moving", color: "blue" },
   charging: { label: "Charging", color: "teal" },
   paused: { label: "Paused", color: "yellow" },
 };
