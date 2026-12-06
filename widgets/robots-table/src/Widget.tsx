@@ -1,5 +1,5 @@
 import { Alert, Badge, Button, Group, Loader, Progress, Stack, Table, Text } from "@mantine/core";
-import { type RobotStatus, useCortexAction, useCortexData } from "@cortex/widget-sdk";
+import { type RobotStatus, useCortexAction, useCortexData } from "@brian7989/cortex-widget-sdk";
 
 const STATUS_META: Record<RobotStatus, { label: string; color: string }> = {
   idle: { label: "Idle", color: "gray" },

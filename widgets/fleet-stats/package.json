@@ -10,7 +10,7 @@
     "@mantine/core": "^9.9.0",
     "@mantine/hooks": "^9.9.0",
     "@tabler/icons-react": "^3.55.0",
-    "@cortex/widget-sdk": "https://github.com/brian7989/cortex/releases/download/sdk-v1.1.0/cortex-widget-sdk-1.1.0.tgz",
+    "@brian7989/cortex-widget-sdk": "^1.1.0",
     "react": "~19.3.1",
     "react-dom": "~19.3.1"
   }

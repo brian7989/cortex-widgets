@@ -1,6 +1,6 @@
 # cortex-widgets
 
-Independent repository of sandboxed Cortex widgets consuming the packaged `@cortex/widget-sdk` release.
+Independent repository of sandboxed Cortex widgets consuming the packaged `@brian7989/cortex-widget-sdk` release.
 
 ## Development
 

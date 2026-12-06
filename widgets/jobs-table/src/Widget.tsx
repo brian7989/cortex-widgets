@@ -9,7 +9,7 @@ import {
   Table,
   Text,
 } from "@mantine/core";
-import { type JobStatus, useCortexAction, useCortexData } from "@cortex/widget-sdk";
+import { type JobStatus, useCortexAction, useCortexData } from "@brian7989/cortex-widget-sdk";
 import { useState } from "react";
 
 const STATUS_META: Record<JobStatus, { label: string; color: string }> = {

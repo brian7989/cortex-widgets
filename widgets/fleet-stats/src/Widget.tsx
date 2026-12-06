@@ -1,5 +1,5 @@
 import { Card, Group, Loader, SimpleGrid, Text } from "@mantine/core";
-import { useCortexData } from "@cortex/widget-sdk";
+import { useCortexData } from "@brian7989/cortex-widget-sdk";
 
 type StatTileProps = {
   label: string;
